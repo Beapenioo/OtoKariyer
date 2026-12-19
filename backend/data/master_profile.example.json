@@ -1,0 +1,112 @@
+{
+  "contact": {
+    "full_name": "Örnek Aday (Bilgisayar Mühendisi)",
+    "email": "ornek.aday@example.com",
+    "phone": "+90 555 000 00 00",
+    "location": "İstanbul, Türkiye",
+    "linkedin": "linkedin.com/in/ornek-aday",
+    "github": "github.com/ornek-aday",
+    "portfolio": "ornekaday.dev"
+  },
+  "default_headline": "Computer Engineer | Backend, AI Systems & Forward Deployed Engineering",
+  "summary_notes": "Bilgisayar mühendisliği yeni mezunu. Python, FastAPI, dağıtık sistemler, LLM tabanlı otomasyon ve tam yığın web geliştirme odaklı.",
+  "education": [
+    {
+      "institution": "Örnek Teknik Üniversitesi",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Engineering",
+      "start_date": "2021",
+      "end_date": "2025",
+      "gpa": "3.45 / 4.00",
+      "highlights": [
+        "Graduation Project: LLM-assisted automated workflow orchestration platform",
+        "Relevant Coursework: Distributed Systems, Database Management, Machine Learning, Operating Systems"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp_1",
+      "company": "TechFlow Yazılım",
+      "role": "Software Engineering Intern",
+      "location": "İstanbul (Hybrid)",
+      "start_date": "Jun 2024",
+      "end_date": "Sep 2024",
+      "bullets": [
+        "Designed and implemented RESTful microservices in Python (FastAPI) and PostgreSQL handling 50K+ daily webhook events.",
+        "Reduced API p95 latency by 38% by introducing Redis caching and optimizing SQLAlchemy query plans.",
+        "Built automated end-to-end integration tests with pytest and GitHub Actions, cutting regression bugs in production releases."
+      ],
+      "technologies": ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "pytest", "GitHub Actions"]
+    },
+    {
+      "id": "exp_2",
+      "company": "DataPulse Analytics",
+      "role": "Part-Time Backend & Data Developer",
+      "location": "Remote",
+      "start_date": "Oct 2024",
+      "end_date": "May 2025",
+      "bullets": [
+        "Built multi-source data ingestion pipelines scraping and normalizing structured data from 12+ external web portals.",
+        "Integrated LLM structured extraction workflows with automatic rate-limit fallback and Pydantic schema validation.",
+        "Collaborated directly with enterprise clients to diagnose data quality issues and deploy custom adapters within 48 hours."
+      ],
+      "technologies": ["Python", "Playwright", "SQLite", "PostgreSQL", "LLM APIs", "Pydantic", "React"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "name": "OtoKariyer — AI Job Automation System",
+      "role": "Creator & Architect",
+      "link": "github.com/ornek-aday/otokariyer",
+      "date": "2025",
+      "bullets": [
+        "Architected a local-first modular monolith automating job discovery, semantic match scoring, and ATS-friendly PDF CV generation.",
+        "Implemented a provider-agnostic LLM router with automatic fallback across Gemini, Groq, and OpenRouter free tiers."
+      ],
+      "technologies": ["Python", "FastAPI", "Playwright", "SQLAlchemy", "React", "LLM Routing"]
+    },
+    {
+      "id": "proj_2",
+      "name": "Distributed Task Monitor",
+      "role": "Lead Developer",
+      "link": "github.com/ornek-aday/task-monitor",
+      "date": "2024",
+      "bullets": [
+        "Developed a real-time job queue observability dashboard using FastAPI WebSockets, React, and Docker Compose.",
+        "Added idempotent retry policies and dead-letter queue inspection to simplify debugging failed background jobs."
+      ],
+      "technologies": ["Python", "FastAPI", "TypeScript", "React", "Docker", "WebSockets"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "skills": ["Python", "TypeScript", "JavaScript", "SQL", "C/C++", "Bash"]
+    },
+    {
+      "category": "Backend & AI",
+      "skills": ["FastAPI", "SQLAlchemy", "PostgreSQL", "SQLite", "Redis", "LLM APIs", "Pydantic", "Playwright"]
+    },
+    {
+      "category": "Frontend & DevOps",
+      "skills": ["React", "Vite", "Tailwind CSS", "Docker", "Git", "GitHub Actions", "Linux"]
+    }
+  ],
+  "languages": ["Turkish (Native)", "English (Professional Working Proficiency - C1)"],
+  "certifications": ["AWS Cloud Practitioner (in progress)"],
+  "target_roles": [
+    "Forward Deployed Engineer",
+    "Software Engineer",
+    "Backend Engineer",
+    "AI Engineer"
+  ],
+  "preferred_locations": ["Istanbul", "Remote", "Europe (Remote/Relocation)"],
+  "common_qa": {
+    "work_authorization_tr": "Yes, Turkish citizen.",
+    "notice_period": "Immediate / 2 weeks",
+    "english_level": "C1 - Fluent in technical and client communication",
+    "relocation_willingness": "Open to remote or relocation"
+  }
+}

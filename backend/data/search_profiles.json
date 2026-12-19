@@ -1,0 +1,158 @@
+{
+  "locations": [
+    "Istanbul, Turkey",
+    "Remote"
+  ],
+  "role_clusters": [
+    {
+      "id": "fde_solutions",
+      "name": "FDE & Çözüm Mühendisliği",
+      "queries": [
+        "Forward Deployed Engineer",
+        "Solutions Engineer",
+        "AI Engineer",
+        "AI Automation Engineer",
+        "Implementation Engineer",
+        "Integration Engineer",
+        "Technical Product Specialist"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "software_backend",
+      "name": "Yazılım & Backend",
+      "queries": [
+        "Junior Software Engineer",
+        "Junior Backend Developer",
+        "Yazılım Geliştirme Uzmanı",
+        "Python Developer",
+        "C# .NET Developer",
+        ".NET Developer",
+        "Software Developer",
+        "Backend Developer",
+        "Yazılım Uzmanı",
+        "Yeni Mezun Yazılım Mühendisi",
+        "Bilgisayar Mühendisi"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cyber_it",
+      "name": "Siber Güvenlik & IT",
+      "queries": [
+        "Junior SOC Analyst",
+        "SOC Analyst",
+        "Siber Güvenlik Uzmanı",
+        "Cyber Security Analyst",
+        "Bilgi Güvenliği Uzman Yardımcısı",
+        "IT Specialist",
+        "Bilgi İşlem Uzmanı"
+      ],
+      "enabled": true
+    }
+  ],
+  "ats_boards": [
+    {
+      "company": "Stripe",
+      "ats_type": "greenhouse",
+      "board_token": "stripe",
+      "enabled": false
+    },
+    {
+      "company": "Anthropic",
+      "ats_type": "greenhouse",
+      "board_token": "anthropic",
+      "enabled": false
+    },
+    {
+      "company": "Linear",
+      "ats_type": "ashby",
+      "board_token": "linear",
+      "enabled": false
+    }
+  ],
+  "filter_rules": {
+    "max_experience_years": 2,
+    "excluded_title_keywords": [
+      "senior",
+      "sr.",
+      "sr",
+      "lead",
+      "principal",
+      "staff",
+      "manager",
+      "director",
+      "head of",
+      "architect",
+      "vp",
+      "chief",
+      "kıdemli",
+      "kidemli",
+      "müdür",
+      "mudur",
+      "direktör",
+      "direktor",
+      "takım lideri",
+      "ekip lideri",
+      "yönetici",
+      "yonetici",
+      "makine mühendisi",
+      "inşaat mühendisi",
+      "elektrik mühendisi",
+      "harita mühendisi",
+      "metalurji mühendisi",
+      "kimya mühendisi",
+      "gıda mühendisi",
+      "çevre mühendisi",
+      "tekstil mühendisi",
+      "ziraat mühendisi",
+      "maden mühendisi",
+      "accessible",
+      "engelli",
+      "engelsiz"
+    ],
+    "excluded_companies": [],
+    "enforce_location_eligibility": true,
+    "allowed_onsite_regions": [
+      "istanbul",
+      "türkiye",
+      "turkey",
+      "avr",
+      "asy",
+      "anadolu",
+      "avrupa",
+      "maslak",
+      "levent",
+      "kadıköy",
+      "ataşehir",
+      "ümraniye",
+      "beşiktaş",
+      "şişli",
+      "sarıyer",
+      "gebze"
+    ],
+    "disqualifying_description_phrases": [
+      "us citizenship required",
+      "u.s. citizenship required",
+      "must be a u.s. citizen",
+      "must be a us citizen",
+      "ts/sci",
+      "top secret clearance",
+      "security clearance",
+      "dod clearance",
+      "itar/ear",
+      "unable to sponsor",
+      "not sponsor visas",
+      "cannot sponsor",
+      "without visa sponsorship",
+      "no visa sponsorship",
+      "authorized to work in the u.s.",
+      "authorized to work in the united states",
+      "us-based only",
+      "only within the united states"
+    ]
+  },
+  "results_per_query": 25,
+  "hours_old": 336,
+  "schedule_interval_hours": 6
+}
